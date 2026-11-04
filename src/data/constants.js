@@ -118,7 +118,7 @@ export const COURSES = [
       { slug: 'test-1', title: 'Test 1', price_egp: 1200, order_index: 0 },
       { slug: 'test-2', title: 'Test 2', price_egp: 1200, order_index: 1 },
     ],
-    instructors: [{ id: 'ins-19', name: 'Mohamed Adham Hussein', initials: 'MA' }],
+    instructors: [{ id: 'ins-20', name: 'Mohamed Farag', initials: 'MF' }],
   },
   {
     id: 'uh-eng-sci1-ifp',
@@ -179,7 +179,7 @@ export const COURSES = [
     features: [],
     topics: [],
     badge: null,
-    instructors: [{ id: 'ins-19', name: 'Mohamed Adham Hussein', initials: 'MA' }],
+    instructors: [{ id: 'ins-20', name: 'Mohamed Farag', initials: 'MF' }],
   },
   {
     id: 'uh-eng-sci2-ifp',
@@ -678,18 +678,6 @@ export const INSTRUCTORS = [
     universities: ['UH'],
     rating: null, students: null,
     bio: "Electrical & Electronics Engineering student who teaches by connecting theory to real-world applications and hands-on problem-solving. Her goal: every student leaves each session more confident, capable, and curious than when they started.",
-  },
-  {
-    id: 'ins-19',
-    name: 'Mohamed Adham Hussein',
-    role: 'Mathematics Instructor',
-    subject: 'Engineering Mathematics',
-    photo: null,
-    initials: 'MA',
-    gradientFrom: '#003F87', gradientTo: '#0047AB',
-    universities: ['UH'],
-    rating: null, students: null,
-    bio: "Ambitious Electrical and Electronic Engineering student passionate about pure mathematics, semiconductor physics, and quantum hardware engineering, with research experience across IoT structural monitoring, sustainable materials, and renewable energy systems.",
   },
   {
     id: 'ins-20',
