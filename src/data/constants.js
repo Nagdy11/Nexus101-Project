@@ -336,6 +336,7 @@ export const COURSES = [
     features: [],
     topics: [],
     badge: null,
+    items: [{ slug: 'test-1', title: 'Written Exam', price_egp: 750, order_index: 1 }],
     instructors: [{ id: 'ins-11', name: 'Abdelrahman Saleh', initials: 'AS' }],
   },
   {
@@ -415,7 +416,7 @@ export const COURSES = [
     topics: [],
     badge: null,
     buy_form_url: 'https://docs.google.com/forms/d/e/1FAIpQLSeHncaAqzo1mRqPUQUDH7NP0BRxNXhzr3lRo4m4ffB20QrdQA/viewform?usp=send_form',
-    items: [{ slug: 'final', title: 'ICT 1', price_egp: 1300, order_index: 0 }],
+    items: [{ slug: 'final', title: 'ICT 2', price_egp: 1500, order_index: 0 }],
     instructors: [{ id: 'ins-21', name: 'Mohamed Mosaad', initials: 'MM' }],
   },
   {
